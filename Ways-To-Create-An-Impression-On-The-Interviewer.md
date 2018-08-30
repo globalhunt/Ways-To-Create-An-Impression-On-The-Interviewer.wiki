@@ -1,0 +1,14 @@
+![](https://www.nmbu.no/sites/default/files/styles/nmbu_artikkel_hovedbilde/public/main_article_media/shutterstock_566474392_kalinin_ilya_0.jpg?itok\u003dx-FFAWJK)
+
+Hiring has become one of the most difficult and important tasks these days. It has become very important for the organization to hire employees according to their needs and demands. In such a situation, the companies can take help from a manpower consultant. A [manpower consultant](https://www.globalhunt.in/client-services.html) understands the requirements of a company and helps them shortlist candidates who are appropriate for them.
+
+Every organization takes their interview process very seriously. They have certainly set rules and regulations based on which they select and hire the employees. Afterall; it is the employees who will represent the organization and add to the company’s profit earning motive. When one goes for an interview it is very important to create an impression on the interviewer. You can have a look at the following points to understand the ways you can create an impression on the interviewer.
+
+* Try to build a rapport- When you go for an interview, it is extremely important for you to build a rapport with the interviewer. It reflects your confidence and respect towards the interviewer. You can start the meeting with a good handshake. Create a balance between listening and speaking.
+* Summarize your experience-Prior to going for the interview research adequately about the job role. The next important thing that you must do at the interview is summarize your experiences in brief, highlighting the parts you think makes you apt for the job. Also, let the interviewer know about how much you have learnt from the previous companies. Try focusing on your strengths.
+* Be on Time- Being punctual is one of the first and foremost things that count. If you show up on time even they will get an idea that you not only value your own time but the interviewer’s time as well.
+* Research about the organization-It is very important to research on the organization before you go for the interview. Check on various social networking sites for information about the company and the employees. This will at least give you an idea of what they are expecting you to be?
+* Ask Questions-Asking question to the interviewer always gives a good impression about you. Ask him about the organization; tell him that you want to know more about the job role. The interviewer will understand that you are very much interested in working with the company if you ask questions.
+* Show your Enthusiasm- You must smile and talk to the interviewer. You must be adequately prepared for your responsibilities. Show your passion and willingness towards the job role and the company.
+
+So, next time you go for an interview following the above-mentioned rules and it will make things easier for you.
